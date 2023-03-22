@@ -66,8 +66,21 @@ We're going to update the bits labeled `<image-paths-go-here>` so the site knows
 ```astro 
   <GalleryLayout>
     <GalleryImages
-      images={['/public/images/albums/whatever-year-it-is/event-name/1.jpg', '/public/images/albums/whatever-year-it-is/event-name/1.jpg', ...]}
+      images={['/public/images/albums/whatever-year-it-is/event-name/1.jpg', '/public/images/albums/whatever-year-it-is/event-name/2.jpg', ...]}
     />
     <GalleryImagesFlopped images={['<images-which-need-rotating-paths-go-here>', '<images-which-need-rotating-paths-go-here>']} />
+  </GalleryLayout>
+```
+
+### Images Which Need Flopping
+Depending on the way that the image was taken, it's not uncommon for them to be shown sideways by default which is what the `GalleryImagesFlopped>` component is for. It works the same way as the standard `<GalleryImages>` component except that it rotates the images by 90° so they appear upright when loaded into the gallery. 
+
+For this example let's say that `4.jpg` and `5.jpg` need rotating while the rest of them decide to play nice and don't need rotating. Do do this you'd want your code to look like this
+```astro 
+  <GalleryLayout>
+    <GalleryImages
+      images={['/public/images/albums/whatever-year-it-is/event-name/1.jpg', '/public/images/albums/whatever-year-it-is/event-name/2.jpg', ...]}
+    />
+    <GalleryImagesFlopped images={['/public/images/albums/whatever-year-it-is/event-name/4.jpg', '/public/images/albums/whatever-year-it-is/event-name/5.jpg']} />
   </GalleryLayout>
 ```
