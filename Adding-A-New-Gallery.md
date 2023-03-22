@@ -50,3 +50,24 @@ public/
 ```
 
 Once you have all your images added into the folder corresponding with the year and event and all your **jpg**'s are named numerically it's time to acctually get them added to the file so the site knows how to display them.
+
+## Updating The Gallery File With Image Paths
+Let's jump back over to the file we made in the [first step](https://github.com/NSS-Robotics/website/wiki/Adding-A-New-Gallery#create-a-new-gallery-page-file) with the gallery layout which currently looks like
+```astro 
+  <GalleryLayout>
+    <GalleryImages
+      images={['<image-paths-go-here>', '<image-paths-go-here>']}
+    />
+    <GalleryImagesFlopped images={['<images-which-need-rotating-paths-go-here>', '<images-which-need-rotating-paths-go-here>']} />
+  </GalleryLayout>
+```
+
+We're going to update the bits labeled `<image-paths-go-here>` so the site knows where to look for the images it's going to display. Assuming that your folder structure looks like the example one in the [quick notes](https://github.com/NSS-Robotics/website/wiki/Adding-A-New-Gallery#quick-notes) you'd want to update your `<GalleryImages>` tags so they they'd look like this
+```astro 
+  <GalleryLayout>
+    <GalleryImages
+      images={['/public/images/albums/whatever-year-it-is/event-name/1.jpg', '/public/images/albums/whatever-year-it-is/event-name/1.jpg', ...]}
+    />
+    <GalleryImagesFlopped images={['<images-which-need-rotating-paths-go-here>', '<images-which-need-rotating-paths-go-here>']} />
+  </GalleryLayout>
+```
