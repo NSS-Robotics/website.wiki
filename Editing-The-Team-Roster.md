@@ -1,6 +1,6 @@
 # Modifying The Team Roster
 
-The team roster file are located at [website/src/components/About/TeamByYear/Years](https://github.com/NSS-Robotics/website/tree/9cd952532a1ab0091c4a412f10af665a3efd560b/src)
+The team roster file are located at [website/src/components/About/TeamByYear/Years](https://github.com/NSS-Robotics/website/tree/staging/src/components/About/TeamByYear/Years)
 
 ## Adding A Member
 1. Open the file corresponding to the years' roster which you want to edit
